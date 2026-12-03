@@ -1,0 +1,6 @@
+{
+  "name": "SAFINA — Sahabat Finansial Syariah",
+  "description": "Platform dompet digital berbasis syariah yang mengintegrasikan transaksi keuangan, perencanaan finansial, SAFINA AI, serta layanan ibadah dan sosial Islam.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
